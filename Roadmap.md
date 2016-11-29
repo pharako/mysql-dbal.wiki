@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Tests
 Add more tests:
 * make sure basic functionality (API provided by `Doctrine\DBAL\Connection`, like `delete()` and `executeUpdate()`) still works as expected

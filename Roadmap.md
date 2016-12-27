@@ -1,6 +1,5 @@
-## Tests
-Add more tests:
-* ~~make sure basic functionality (API provided by `Doctrine\DBAL\Connection`, like `delete()` and `executeUpdate()`) still works as expected~~
+## Documentation
+Add more documentation:
 * ~~document parameters passed to `upsert()`~~
 * ~~document risks of upsert~~
 * document the fact that, as long as types are passed in function calls, parameters will be bound out of the box

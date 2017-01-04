@@ -1,3 +1,6 @@
+## Features
+* Add [`REPLACE INTO` functionality](https://dev.mysql.com/doc/refman/5.7/en/replace.html)
+
 ## Documentation
 Add more documentation:
 * ~~document parameters passed to `upsert()`~~
